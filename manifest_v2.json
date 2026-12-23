@@ -1,0 +1,36 @@
+{
+  "item": {
+    "id": "com.leshimeiwei.balatro",
+    "restype": "quick_app",
+    "name": "小丑牌",
+    "description": "超还原的腕上牌组构筑体验，150张小丑牌、15副常规牌组、8档难度及20项挑战。每局都有不同组合，连锁计分、商店开包和牌型升级，让策略不断变化。横划连选，快速出牌；支持沉浸演出、快速响应及关闭动效，按自己的节奏畅玩。离线单机，进度本地保存。本作为 Balatro 非官方手表适配版；局内资金无现金价值，补充包概率见预览，部分规则和显示针对小屏简化。",
+    "preview": [
+      "media/01.jpg",
+      "media/02.jpg",
+      "media/03.jpg",
+      "media/04.jpg",
+      "media/01_score.jpg",
+      "media/07_odds.jpg",
+      "media/08_notice.jpg"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "leshimeiwei",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "1.0.2",
+      "file_name": "downloads/com.leshimeiwei.balatro.release.1.0.2.rpk",
+      "versionCode": 5
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
